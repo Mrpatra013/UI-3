@@ -1,0 +1,28 @@
+/* ============================ menu ============================= */
+.menu { position: fixed; inset: 0; z-index: 70; display: flex; flex-direction: column; pointer-events: none; }
+.menu.open { pointer-events: auto; }
+.menu-backdrop { position: absolute; inset: 0; background: var(--brand-deep); opacity: 0; }
+.menu-panel {
+  position: relative; display: flex; flex-direction: column; height: 100%;
+  padding: 0.5rem; color: #fff; opacity: 0; will-change: transform, opacity;
+}
+@media (min-width: 640px) { .menu-panel { padding: 0.75rem; } }
+.menu-inner { display: flex; flex-direction: column; height: 100%; padding: 1.5rem; }
+@media (min-width: 640px) { .menu-inner { padding: 2rem 2.5rem 2.5rem; } }
+.menu-top { display: flex; align-items: center; justify-content: space-between; }
+.menu-brand { display: flex; align-items: center; gap: 0.5rem; font-size: 1rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.2em; }
+.menu-brand svg { width: 1.25rem; height: 1.25rem; flex: none; }
+.menu-nav { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; gap: 0.5rem; }
+.menu-nav a {
+  display: block; font-size: 3rem; font-weight: 500; letter-spacing: -0.02em; line-height: 1.05;
+  opacity: 0; will-change: transform, opacity; transition: color 0.25s ease;
+}
+@media (min-width: 640px) { .menu-nav a { font-size: 4.5rem; } }
+.menu-nav a:hover { color: var(--brand-light); }
+.menu-bottom {
+  border-top: 1px solid rgba(255,255,255,0.15); padding-top: 2rem;
+  display: flex; flex-direction: column; gap: 1.5rem;
+}
+@media (min-width: 640px) { .menu-bottom { flex-direction: row; align-items: center; justify-content: space-between; } }
+.menu-social { display: flex; gap: 1.25rem; font-size: 0.875rem; color: rgba(255,255,255,0.7); }
+.menu-social a:hover { color: #fff; }

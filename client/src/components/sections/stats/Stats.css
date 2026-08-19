@@ -1,0 +1,15 @@
+/* ============================ stats ============================ */
+.stats {
+  background: var(--brand-deep); color: var(--on-brand);
+  border-radius: var(--radius-card-lg); margin-top: 0.75rem; padding: 5rem 1.5rem;
+}
+@media (min-width: 640px) { .stats { padding: 5rem 2.5rem; } }
+.stat-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0,1fr));
+  column-gap: 2rem; row-gap: 3rem; margin-top: 4rem;
+}
+@media (min-width: 1024px) { .stat-grid { grid-template-columns: repeat(4, minmax(0,1fr)); } }
+.stat-cell { border-top: 1px solid rgba(255,255,255,0.2); padding-top: 1.25rem; }
+.stat-val { font-size: 3.75rem; font-weight: 500; letter-spacing: -0.02em; line-height: 1; display: block; }
+@media (min-width: 640px) { .stat-val { font-size: 4.5rem; } }
+.stat-lab { font-size: 0.875rem; color: rgba(255,255,255,0.65); margin-top: 0.75rem; display: block; }

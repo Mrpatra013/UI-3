@@ -1,0 +1,63 @@
+/* ============================ hero ============================= */
+.hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: flex; flex-direction: column;
+  background: var(--brand-deep); color: var(--on-brand);
+  border-radius: var(--radius-card-lg);
+  height: calc(100svh - 1rem); min-height: 36rem;
+}
+@media (min-width: 640px) { .hero { height: calc(100svh - 1.5rem); } }
+.hero-bg { position: absolute; inset: 0; z-index: -10; overflow: hidden; }
+.hero-plate { position: absolute; left: 0; right: 0; top: -16%; height: 132%; width: 100%; will-change: transform; }
+.hero-plate img { width: 100%; height: 100%; object-fit: cover; }
+.hero-veil {
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, rgba(15,47,99,0.65), rgba(15,47,99,0.35), rgba(15,47,99,0.75));
+}
+.hero-title-wrap { padding: 1rem 1.5rem 0; }
+@media (min-width: 640px) { .hero-title-wrap { padding: 1rem 2.5rem 0; } }
+.hero-title {
+  /* 12.5vw is the design size; --hero-fit shrinks it only when the line
+     would otherwise bleed past the hero card's rounded edge. */
+  font-size: calc(12.5vw * var(--hero-fit, 1));
+  font-weight: 500; text-transform: uppercase;
+  line-height: 0.85; letter-spacing: -0.02em; white-space: nowrap;
+}
+.hero-bottom {
+  margin-top: auto; display: flex; flex-direction: column; gap: 1.5rem;
+  padding: 0 1.5rem 2rem;
+}
+@media (min-width: 640px) {
+  .hero-bottom { flex-direction: row; justify-content: space-between; align-items: flex-end; padding: 0 2.5rem 2.5rem; }
+}
+.hero-tagline {
+  font-size: 2.4rem; font-weight: 500; text-transform: uppercase;
+  line-height: 0.95; letter-spacing: -0.02em; color: rgba(255,255,255,0.85);
+}
+.hero-cluster { display: flex; align-items: flex-end; gap: 1rem; }
+
+/* ---------------------- collection slider ---------------------- */
+.collection { display: none; width: 16rem; flex-direction: column; gap: 0.75rem; }
+@media (min-width: 768px) { .collection { display: flex; } }
+.collection-stage { position: relative; }
+.coll-card { display: flex; gap: 0.75rem; align-items: center; }
+.coll-card.leaving { position: absolute; inset: 0; }
+.coll-card img { width: 3.5rem; height: 3.5rem; flex: none; border-radius: 0.75rem; object-fit: cover; }
+.coll-meta { min-width: 0; display: flex; flex-direction: column; gap: 0.125rem; }
+.coll-brand { font-size: 0.7rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; }
+.coll-title { font-size: 0.7rem; text-transform: uppercase; opacity: 0.8; }
+.coll-cta { font-size: 0.65rem; text-decoration: underline; text-underline-offset: 3px; margin-top: 0.25rem; }
+
+/* ------------------------- membership -------------------------- */
+.membership { width: 100%; max-width: 20rem; display: flex; gap: 0.75rem; align-items: stretch; }
+@media (min-width: 640px) { .membership { max-width: 15rem; } }
+.mem-left { display: flex; flex-direction: column; justify-content: space-between; gap: 0.5rem; flex: 1 1 auto; }
+.mem-value { font-size: 1.875rem; font-weight: 500; line-height: 1; }
+.mem-dots { display: flex; }
+.mem-dots span {
+  width: 1.25rem; height: 1.25rem; border-radius: var(--radius-pill);
+  border: 1px solid rgba(15,47,99,0.4); margin-right: -0.5rem;
+}
+.mem-dots span:last-child { margin-right: 0; }
+.mem-caption { font-size: 0.65rem; opacity: 0.8; }
+.membership > img { width: 4rem; flex: none; aspect-ratio: 3 / 4; border-radius: 0.75rem; object-fit: cover; }

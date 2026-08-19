@@ -1,0 +1,60 @@
+/* =========================== trust ============================= */
+.trust {
+  position: relative; isolation: isolate; overflow: hidden;
+  background: var(--background); padding: 4rem 1.5rem;
+}
+@media (min-width: 640px) { .trust { padding: 5rem 2.5rem; } }
+.trust-top {
+  position: relative; z-index: 20; display: flex; flex-direction: column;
+  gap: 2rem; align-items: flex-start;
+}
+@media (min-width: 640px) { .trust-top { flex-direction: row; justify-content: space-between; align-items: flex-start; } }
+.pct-badge {
+  width: 7rem; height: 7rem; flex: none; border-radius: var(--radius-pill);
+  background: var(--surface); display: grid; place-items: center; text-align: center; padding: 0.5rem;
+}
+@media (min-width: 640px) { .pct-badge { width: 8rem; height: 8rem; } }
+.pct-badge b { font-size: 1.5rem; font-weight: 500; display: block; }
+.pct-badge small { font-size: 0.6rem; color: var(--ink-soft); display: block; max-width: 7em; margin: 0.25rem auto 0; line-height: 1.35; }
+.badge-card {
+  max-width: 28rem; display: flex; gap: 1rem; border-radius: var(--radius-card);
+  background: var(--surface); padding: 1.25rem;
+}
+@media (min-width: 640px) { .badge-card { gap: 1.25rem; padding: 1.5rem; } }
+.badge-chip {
+  border-radius: 0.75rem; background: var(--background); padding: 0.5rem 1rem;
+  font-size: 1.25rem; font-weight: 500; align-self: flex-start; flex: none;
+}
+.badge-card h3 { font-size: 1.125rem; font-weight: 500; }
+.badge-card p { font-size: 0.75rem; color: var(--ink-soft); line-height: 1.625; margin-top: 0.5rem; }
+
+.trust-title {
+  position: relative; z-index: 0; pointer-events: none; user-select: none; -webkit-user-select: none;
+  max-width: 88rem; margin: 3rem auto 0;
+  font-size: 8.2vw; font-weight: 500; text-transform: uppercase;
+  line-height: 1.02; letter-spacing: -0.02em; color: var(--ghost);
+}
+.ghost-row { display: flex; justify-content: space-between; align-items: baseline; }
+.gw-wrap { display: inline-block; will-change: transform; }
+.gw-wrap .clip { padding-bottom: 0.12em; }
+.gw-ink { color: var(--ink); }
+
+.coach-slot { position: relative; z-index: 10; display: flex; justify-content: center; margin-top: 2.5rem; }
+@media (min-width: 640px) {
+  .coach-slot { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); margin-top: 0; }
+}
+.coach-in { width: 13rem; }
+@media (min-width: 640px) { .coach-in { width: 16rem; } }
+.coach-fig {
+  position: relative; transform: rotate(6deg); aspect-ratio: 3 / 4;
+  border-radius: var(--radius-card); background: var(--brand); overflow: hidden;
+  box-shadow: 0 1.5rem 3rem rgba(15,47,99,0.25);
+}
+.coach-fig img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.coach-fig .glass-cap { background: rgba(15,47,99,0.4); }
+
+.trust-controls {
+  position: relative; z-index: 20; margin-top: 3rem;
+  display: flex; align-items: center; justify-content: space-between;
+}
+@media (min-width: 640px) { .trust-controls { margin-top: 6rem; } }
